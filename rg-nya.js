@@ -1,5 +1,7 @@
 // zzz
 window.GALLERY_DATA = [
+  { id: "SHCAEmDx_IIqVMn", tw: "KGGu-kkEuKAAQ-mGKm-", d: "2026-12-30" },
+  { id: "SHjP9D_oAIIz2OK", tw: "KGGEQ44Akum4QuQQGKk", d: "2026-12-30" },
   { id: "Sac2v_2x1IPSRYw", tw: "", d: "2026-12-30" },
   { id: "SaDS7rBofIP2UP-", tw: "", d: "2026-12-30" },
   { id: "SHPrZSsoXII3ujR", tw: "", d: "2026-12-30" },
